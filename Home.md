@@ -17,3 +17,6 @@ For this challenge, we will be partnering with [LinedanceAI](https://www.linedan
 # Open-source Objective 
 * Create a platform that is scalable and reusable, reducing the barrier to entry for research or products to be built for this field. 
 
+# LineDanceAI Endpoint and usage:
+* API specs can be found here: https://documenter.getpostman.com/view/11912330/TVRoYmnV#815560c4-f3df-45a1-ba2f-b5b32317e274
+* There are 4 services: Identity, Preprocessing, Database Management and Analysis APIs
