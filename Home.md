@@ -17,4 +17,4 @@ For this challenge, we will be partnering with [LinedanceAI](https://www.linedan
 # Open-source Objective 
 * Create a platform that is scalable and reusable, reducing the barrier to entry for research or products to be built for this field. 
 
-![](https://static.wixstatic.com/media/f70a8c_6dcf3ac9ec564d90acdb196e8685c64ef000.jpg/v1/fill/w_862,h_440,al_c,q_85,usm_0.33_1.00_0.00/f70a8c_6dcf3ac9ec564d90acdb196e8685c64ef000.webp)
+![](https://video.wixstatic.com/video/f70a8c_6dcf3ac9ec564d90acdb196e8685c64e/480p/mp4/file.mp4)
